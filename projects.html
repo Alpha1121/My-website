@@ -33,6 +33,38 @@ article.card details{margin-top:10px}summary{color:var(--gold);cursor:pointer;fo
 footer.site{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted)}
 .sig{font-family:var(--serif);font-style:italic;color:var(--ink)}
 @media(max-width:760px){.hero{grid-template-columns:1fr}nav{gap:12px}main{padding-top:28px}}
+
+/* Mobile layout fixes 2026-12-15 */
+html,body{overflow-x:hidden;max-width:100%}
+img,video,iframe,embed,object{max-width:100%;height:auto}
+.wrap{width:100%}
+.bar,.card,nav{min-width:0}
+.brand{white-space:nowrap}
+.doors,.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+h1,h2,h3,p,a,li{overflow-wrap:break-word}
+pre{overflow-x:auto;max-width:100%}
+table{max-width:100%}
+.cv-pages{max-width:860px;margin:0 auto}
+.cv-pages img{display:block;width:100%;height:auto;margin:0 auto 18px;background:#fff;border-radius:8px}
+.pdf-btn{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:10px 22px;font-weight:700;margin:6px 0 22px}
+.pdf-btn:hover{background:var(--gold);color:#171207;text-decoration:none}
+@media(max-width:760px){
+.wrap{padding:0 16px}
+.bar{flex-direction:column;align-items:flex-start;gap:10px;padding:14px 0}
+nav{gap:8px 14px}
+nav a{font-size:14px;padding:4px 0}
+main{padding:28px 0 56px}
+h1{font-size:clamp(30px,9vw,40px)}
+.card{padding:18px}
+.card img{width:calc(100% + 36px);margin:-18px -18px 14px}
+.prose p{font-size:17px}
+.hero{gap:22px}
+}
+@media(max-width:380px){
+nav{gap:6px 11px}
+nav a{font-size:13.5px}
+.brand{letter-spacing:.14em}
+}
 </style></head>
 <body><header class="site"><div class="wrap bar"><a class="brand" href="index.html">AMOGH SINHA</a><nav><a href="index.html" class="">Home</a><a href="about.html" class="">About</a><a href="research.html" class="">Research</a><a href="framework.html" class="">Framework</a><a href="blog/index.html" class="">Writing</a><a href="projects.html" class="active">Projects</a><a href="cv.html" class="">CV</a><a href="contact.html" class="">Contact</a></nav></div></header>
 <main><div class="wrap"><p class="eyebrow">Supporting range</p><h1>Projects</h1>
